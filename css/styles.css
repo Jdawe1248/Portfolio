@@ -15,6 +15,11 @@ body {
   background: var(--bg);
   color: var(--text);
   line-height: 1.6;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+
 }
 
 .site-header {
@@ -23,7 +28,7 @@ body {
   border-bottom: 4px solid var(--accent);
 }
 
-.site-header_name {
+.site-header__name {
   margin: 0;
   font-family: var(--font-heading);
   font-size: 2rem;
@@ -40,6 +45,11 @@ body {
   color: #F5F2EB;
   font-weight: bold;
   text-decoration: none;
+}
+
+.site-header__inner {
+  max-width: 1000px;
+  margin: 0 auto;
 }
 
 .site-header a:hover {
@@ -69,4 +79,98 @@ body {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
   gap: 1.5rem;
+}
+
+.site-main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+  flex: 1;
+  width: 100%;
+  padding: 2rem 1.25rem;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+}
+
+.site-about h2{
+  grid-column: 1 / -1;
+  margin-top: 2rem;
+  margin-bottom: 0;
+}
+
+.site-about__item {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-top: 4px solid var(--accent);
+}
+
+.site-about__item i {
+  color: var(--accent);
+  margin-left: 0.5rem;
+}
+
+.site-about__item h3 { 
+  margin-top: 0; 
+}
+
+.site-intro { 
+  font-size: 3rem 0; 
+}
+
+.site-intro h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.site-intro p {
+  font-size: 1.25rem;
+}
+
+footer {
+  background: var(--header-bg);  /* or #1d3c33 */
+  color: #ffffff;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+footer a {
+  color: var(--bg);
+  text-decoration: underline;
+}
+
+
+@media (max-width: 750px) {
+  .site-header {
+    padding: 1rem;
+  }
+
+  .site-header__inner {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .site-header__name {
+    font-size: 1.6rem;
+    white-space: nowrap;
+  }
+
+  .site-nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.25rem;
+  }
+
+  .site-nav a {
+    white-space: nowrap;
+    padding: 0.4rem 0.7rem;
+    font-size: 1rem;
+  }
+
+  .site-intro h1 {
+    font-size: 2rem;
+    line-height: 1.2;
+  }
 }
