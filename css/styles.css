@@ -23,13 +23,12 @@ body {
 }
 
 .site-header {
-  background: #1d3c33;
-  padding: 2rem;
+  background: var(--header-bg);
+  padding: 2rem 0;
   border-bottom: 4px solid var(--accent);
 }
 
 .site-header__name {
-  margin: 0;
   font-family: var(--font-heading);
   font-size: 2rem;
   text-decoration: none;
@@ -39,6 +38,11 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
 }
 
 .site-header__name,
@@ -50,11 +54,6 @@ body {
   color: #F5F2EB;
   font-weight: bold;
   text-decoration: none;
-}
-
-.site-header__inner {
-  max-width: 1000px;
-  margin: 0 auto;
 }
 
 .site-header a:hover {
@@ -92,7 +91,6 @@ body {
   padding: 2rem 1.25rem;
   flex: 1;
   width: 100%;
-  padding: 2rem 1.25rem;
 }
 
 h1, h2, h3 {
@@ -107,7 +105,7 @@ h1, h2, h3 {
 
 .site-about__item,
 .resume-block {
-  background: #ffffff;
+  background: var(--bg);
   padding: 1.5rem;
   border-radius: 8px;
   border-top: 4px solid var(--accent);
@@ -123,7 +121,7 @@ h1, h2, h3 {
 }
 
 .site-intro { 
-  font-size: 3rem 0; 
+  padding: 3rem 0; 
 }
 
 .site-intro h1 {
@@ -161,7 +159,6 @@ footer a {
 
 .resume-layout {
   display: grid;
-  grid-template-columns: 1fr 1fr;
   gap: 1.5rem;
   grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
 }
@@ -240,9 +237,23 @@ footer a {
   flex-direction: column;
 }
 
-.sample-card ul {
+.sample-card__title {
   margin-top: auto;
-   list-style: none;
+}
+
+.sample-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.sample-card h2 { 
+  margin: 0 0 0.5rem; 
+}
+
+.sample-card ul {
+  margin-top: 0.5rem;
+  list-style: none;
   padding: 0;
   display: flex;
   flex-wrap: wrap;
@@ -254,12 +265,6 @@ footer a {
   padding: 0.15rem 0.7rem;
   border-radius: 99px;
   font-size: 0.9rem;
-}
-
-.sample-card img {
-  width: 100%;
-  height: auto;
-  border-radius: 6px;
 }
 
 img {
